@@ -1,0 +1,29 @@
+{
+  "description": "Anti-Rust Spotter: detects interesting code/architecture moments after tool use and shows a tiny nudge without spending model tokens.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/spotter.js"],
+            "timeout": 3
+          }
+        ]
+      },
+      {
+        "matcher": "Read|Grep|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/spotter.js"],
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

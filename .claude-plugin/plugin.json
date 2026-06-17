@@ -1,0 +1,10 @@
+{
+  "name": "anti-rust",
+  "description": "Low-token developer coaching skills and passive spotter hooks for Claude Code: compact /btw side-lesson prompts, architecture notes, syntax observations, and mini quizzes calibrated by level.",
+  "version": "0.3.1",
+  "author": {
+    "name": "Your Team"
+  },
+  "license": "MIT",
+  "repository": "https://example.com/your-org/claude-anti-rust"
+}

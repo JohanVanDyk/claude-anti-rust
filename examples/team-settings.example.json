@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "anti-rust@team-tools": true
+  },
+  "extraKnownMarketplaces": {
+    "team-tools": {
+      "source": {
+        "source": "github",
+        "repo": "your-org/claude-plugins"
+      }
+    }
+  }
+}
